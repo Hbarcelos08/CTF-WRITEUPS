@@ -1,4 +1,4 @@
-# 🔐 CTF WRITEUPS
+# CTF WRITEUPS
 
 Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 
@@ -6,7 +6,7 @@ Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 
 ---
 
-## 📂 Structure
+## Structure
 
 ```
 ├── hack-the-box/
@@ -22,7 +22,7 @@ Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 └── _template.md
 ```
 
-## 🎯 Progress
+## Progress
 
 | Platform | Completed |
 |----------|-----------|
