@@ -22,6 +22,8 @@ Fawn is a Starting Point machine that introduces FTP enumeration and exploitatio
 nmap -sV -sC -p- 10.129.145.37
 ```
 
+![nmap scan results](images/fawn/01-nmap-scan.png)
+
 **Results:**
 - **Port 21/tcp** — FTP (vsftpd 3.0.3)
   - Anonymous FTP login allowed
@@ -30,13 +32,17 @@ nmap -sV -sC -p- 10.129.145.37
 
 The nmap scan immediately reveals the attack vector: FTP with anonymous login enabled. No other ports are open.
 
+![nmap highlights — vsftpd 3.0.3 and OS: Unix](images/fawn/02-nmap-highlights.png)
+
 ### Service Enumeration
 
 Checking FTP anonymous login capability:
 
 ```bash
-ftp -? 
+ftp -?
 ```
+
+![ftp help — flag -a for anonymous login](images/fawn/03-ftp-help.png)
 
 The `-a` flag enables automatic anonymous login. Alternatively, you can connect and manually type `anonymous` as the username with a blank password.
 
@@ -54,6 +60,8 @@ ftp 10.129.145.37
 - **Password:** (blank)
 - **Response:** `230 Login successful.`
 
+![FTP anonymous login successful](images/fawn/04-ftp-login.png)
+
 Listed files on the server:
 
 ```bash
@@ -61,6 +69,8 @@ ftp> ls
 ```
 
 Found `flag.txt` (32 bytes, dated Jun 04 2021).
+
+![FTP ls showing flag.txt](images/fawn/05-ftp-ls.png)
 
 Downloaded the flag:
 
@@ -73,11 +83,15 @@ ftp> get flag.txt
 32 bytes received in 00:00 (4.20 KiB/s)
 ```
 
+![FTP get flag.txt — transfer complete](images/fawn/06-ftp-get-flag.png)
+
 Read the flag locally:
 
 ```bash
 cat flag.txt
 ```
+
+![cat flag.txt — flag revealed](images/fawn/07-cat-flag.png)
 
 ---
 
@@ -86,6 +100,8 @@ cat flag.txt
 ```
 root: 035db21c881520061c53e0536e44f815
 ```
+
+![Root flag owned](images/fawn/08-flag-submit.png)
 
 ---
 
