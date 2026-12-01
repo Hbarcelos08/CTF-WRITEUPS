@@ -26,8 +26,16 @@ Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 
 | Platform | Completed |
 |----------|-----------|
-| Hack The Box | 0 |
+| Hack The Box | 1 |
 | TryHackMe | 0 |
+
+## Write-ups
+
+### Hack The Box — Starting Point
+
+| Machine | Difficulty | Tags | Link |
+|---------|-----------|------|------|
+| Fawn | Very Easy | `FTP` `anonymous-login` | [Read](hack-the-box/starting-point/fawn.md) |
 
 ---
 
