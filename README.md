@@ -31,7 +31,7 @@ Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 
 ## Write-ups
 
-### Hack The Box — Starting Point
+### Hack The Box: Starting Point
 
 | Machine | Difficulty | Tags | Link |
 |---------|-----------|------|------|
@@ -40,4 +40,4 @@ Penetration testing write-ups from Hack The Box and TryHackMe challenges.
 
 ---
 
-> *"The objective here is not speed but meticulousness."* — Hack The Box
+> *"The objective here is not speed but meticulousness."* Hack The Box
